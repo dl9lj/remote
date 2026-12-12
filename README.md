@@ -1,6 +1,6 @@
 # remote
 remote station with icom or yaesu transceiver
-simple remote station (transmit only) with WEB interface.
+simple remote station (**transmit only**) with WEB interface.
 
 Remote1: Block diagram of LAN solution with audio server
 
