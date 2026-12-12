@@ -3,12 +3,17 @@ remote station with icom or yaesu transceiver
 simple remote station (transmit only) with WEB interface.
 
 ![J1](pics/Remote1.png)
+Block diagram of LAN solution with audio server. 
+
 
 ![J2](pics/Remote2.png)
+Block diagram of a solution with WLAN Hotspot (e.g. mobile phone)
 
 ![J3](pics/Remote3.png)
+Block diagram of a solution for an old transceiver without Remote or CAT interface
 
 ![J4](pics/Remote4.png)
+Block diagram of a solution without audio server using a FM transceiver for audio transmission
 
 
 REMOTE rev1
