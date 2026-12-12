@@ -119,8 +119,7 @@ sudo apt install pyserial
 sudo apt install python3-serial
 To access the interfaces as a sudoer, the users must be added.
 sudo gtkterm
-sudo usermod -aG sudo test123
-sudo usermod -aG sudo dl0dwl
+sudo usermod -aG sudo test
 
 alsa audio
 The remote computer is operated without a monitor. If you access the sound devices via ssh using alsamixer, the
