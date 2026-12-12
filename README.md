@@ -3,8 +3,7 @@ remote station for icom- or yaesu transceiver
 
 simple remote station to connect a transmitter over the internet (**transmit only**).
 
-**What is required at the remote location?**
-AC connection and a mobile phone (hotspot) 
+only AC connection and a mobile phone (hotspot) is required at the remote location.
 
 Remote1: Block diagram of LAN solution with audio server
 
