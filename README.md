@@ -1,7 +1,7 @@
 # remote
 remote station for icom- or yaesu transceiver
 
-simple remote station (**transmit only**) to connect a transmitter over the internet.
+simple remote station to connect a transmitter over the internet (**transmit only**).
 
 Remote1: Block diagram of LAN solution with audio server
 
