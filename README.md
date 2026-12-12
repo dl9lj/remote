@@ -54,26 +54,26 @@ WireGuard can be used from Fritz!OS 7.50. However, the connection does not work 
 all providers. A working WireGuard connection could be set up, for example, with a Fritz!Box 7490 with
 1&1. On the remote side, the remote PC can reach the control computer via a Vodafone hotspot.
 
-Audio connection over LAN
+#Audio connection over LAN
 An audio server can be started on the remote computer with ./serverb.sh. On the
 control computer, an audio stream can be started with ./mic.sh, which can be received by the audio server
 on the remote computer. The remote computer can be connected to the transceiver via a USB sound card.
 
-Remote PC
+#Remote PC
 In addition to the two directories icom and yaesu, some tools must be installed on the remote PC.
 sudo apt install gstreamer1.0-tools gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-pulseaudio
 sudo ufw allow 5004/udp
 sudo apt install ffmpeg
 Test with ffmpeg -re -i song.mp3 -c:a libopus -b:a 128k -ar 48000 -payload_type 96 -f rtp rtp://<IP>:5004
 
-Control PC
+#Control PC
 The audio tools must also be installed on the control PC.
 sudo apt install gstreamer1.0-tools gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-pulseaudio
 sudo ufw allow 5004/udp
 sudo apt install ffmpeg
 Test with ffmpeg -re -i song.mp3 -c:a libopus -b:a 128k -ar 48000 -payload_type 96 -f rtp rtp://<IP>:5004
 
-WireGuard VPN
+#WireGuard VPN
 The VPN can be enabled in the Fritz!Box. Fritz!Box 7490, Fritz!OS 7.62
 Internet - Permit Access - VPN (WireGuard) - Add Connection
 An account must be created so that the Fritz!Box can be found again on the internet.
@@ -95,14 +95,14 @@ The remote computer is connected to the internet via a mobile phone hotspot and 
 Fritz!Box. With ip a you can find the new IP address and ping the computers connected to the
 Fritz!Box. The remote computer can now be reached via ssh from the control computer at the Fritz!Box.
 
-ssh
+#ssh
 If ssh was not installed, you can install it afterwards.
 sudo apt install openssh-server
 sudo systemctl status ssh
 sudo ufw allow ssh
 sudo ufw status
 
-python3
+#python3
 If python is not installed, it must also be installed afterwards.
 sudo apt install make gcc libgtk-3-dev libwebkitgtk-dev libgstreamer-gl1.0-0 freeglut3 freeglut3-dev
 pip install -U -f https://wxpython.org(lsb_release -rs) wxPython
@@ -113,7 +113,7 @@ pip install -U -f https://extras.wxpython.org/wxPython4/extras/linux/gtk3/ubuntu
 pip install -U -f https://extras.wxpython.org/wxPython4/extras/linux/gtk3/ubuntu-24.04 wxPython
 sudo apt install python3-wxgtk4.0
 
-pyserial
+#pyserial
 pyserial is required for the USB serial interfaces.
 sudo apt install pyserial
 sudo apt install python3-serial
@@ -121,7 +121,7 @@ To access the interfaces as a sudoer, the users must be added.
 sudo gtkterm
 sudo usermod -aG sudo test
 
-alsa audio
+#alsa audio
 The remote computer is operated without a monitor. If you access the sound devices via ssh using alsamixer, the
 USB sound card is not easy to find. The default is pipewire.
 aplay -l gives you a list of the connected sound devices.
@@ -130,12 +130,12 @@ By changing the value (0,1,2...) you can access the various sound devices.
 With aplay -D plughw:1,0 hallo.wav, audio files can be played on card 1.
 
 
-Arduino (Power and PTT)
+#Arduino (Power and PTT)
 int pwrPin = 2; // turn on, off power relay, ac power connector
 int pttPin = 4; // turn on, off ptt relay , 3.5mm receptacle
 
 
-Adapter
+#Adapter
 Icom IC-735 ACC1 (2 GND, 3 PTT, 4 MOD) -> DSUB9 (x,y,z)
 Icom IC-735 Remote (1 RXD, 3 GND) -> PIN (x,y)
 Yaesu FT-840 MIC (6 PTT, 7 GND, 8 MOD) -> DSUB9 (x,y,z)
