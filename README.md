@@ -138,13 +138,17 @@ int pwrPin = 2; // turn on, off power relay, ac power connector
 int pttPin = 4; // turn on, off ptt relay , 3.5mm receptacle
 
 
-#### Adapter
-Icom IC-735 ACC1 (2 GND, 3 PTT, 4 MOD) -> DSUB9 (x,y,z)
-Icom IC-735 Remote (1 RXD, 3 GND) -> PIN (x,y)
-Yaesu FT-840 MIC (6 PTT, 7 GND, 8 MOD) -> DSUB9 (x,y,z)
-Yaesu FT-840 CAT (1 GND, 3 RXD) -> PIN (x,y)
-USB-UART(5V) PIN (x TXD, y GND)
+#### Cable
+Icom IC-735 ACC1 (2 GND, 3 PTT, 4 MOD, 5 AF) -> DSUB9 (6/7,5,1,3)
+Icom IC-735 Remote (TIP1 RXD, 3 GND) -> PIN (4,1)
+Yaesu FT-840 MIC (6 PTT, 7 GND, 8 MOD) -> DSUB9 (5,6,1)
+Yaesu FT-840 CAT (1 GND, 3 RXD) -> PIN (4,1)
+USB-UART(5V) PIN (4 TXD, 1 GND)
 USB-Audio -> 3.5mm Jack (1 Audio, 3 GND)
 
+#### Adapter
+DSUB (1 MIC, 5 PTT, 6 GND, 7 MIC GND)
+Audio 3.5mm receptacle (1 Audio, 3 GND)
+PTT 3.5mm receptacle (1 PTT, 3 GND)
 
 #### 
