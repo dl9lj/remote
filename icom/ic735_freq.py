@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Send an ICOM CI-V command via /dev/ttyUSB0 (1200 baud, 8N1)."""
+import serial
+
+PORT = "/dev/ttyUSB0"
+icom = bytes([0xFE, 0xFE, 0x04, 0xE0, 0x05, 0x00, 0x69, 0x03, 0x01, 0xFD])
+
+with serial.Serial(PORT, baudrate=1200, bytesize=serial.EIGHTBITS,
+                   parity=serial.PARITY_NONE, stopbits=serial.STOPBITS_ONE,
+                   timeout=1) as ser:
+    ser.write(icom)
+    ser.flush()
+    print("sent:", icom.hex(" ").upper())
