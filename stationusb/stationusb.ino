@@ -1,5 +1,7 @@
 /*
  stationusb.ino
+ ac-ptt-relay-box
+ 
  This sketch receives command characters over the USB-B serial port
  (hardware UART, 9600 baud) switches Power and PTT on and off.
 
