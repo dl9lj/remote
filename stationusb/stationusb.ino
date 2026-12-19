@@ -1,5 +1,5 @@
 /*
- station_a.ino
+ stationusb.ino
  This sketch receives command characters over the USB-B serial port
  (hardware UART, 9600 baud) switches Power and PTT on and off.
  Originally a UDP version (based on Arduino public domain Example
