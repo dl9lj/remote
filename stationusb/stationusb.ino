@@ -2,9 +2,7 @@
  stationusb.ino
  This sketch receives command characters over the USB-B serial port
  (hardware UART, 9600 baud) switches Power and PTT on and off.
- Originally a UDP version (based on Arduino public domain Example
- UDPSendReceive.pde from Michael Margodis); see station.ino.lan.bak
- 
+
  compiled with Arduino 2.3.10 running on 
  ubuntu 22.04 LTS (64Bit)
 
