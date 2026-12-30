@@ -151,4 +151,38 @@ DSUB (1 MIC, 5 PTT, 6 GND, 7 MIC GND)
 Audio 3.5mm receptacle (1 Audio, 3 GND)  
 PTT 3.5mm receptacle (1 PTT, 3 GND)  
 
-#### 
+#### Procedure
+- establish vpn connection to the remote computer   
+- open 4 terminals on control computer  
+  
+Terminal 1: start your local receiver (e.g. SDR / WebSDR)   
+  
+Terminal 2:   
+  ssh name@remotecomputer  
+  cd yaesu  
+  sudo python3 key.py  
+  o to turn power on  
+  
+Terminal 3:  
+  ssh name@remotecomputer  
+  cd yaesu  
+  sudo python3 ft840_freq.py --port /dev/ttyUSB0 3.69 --mode LSB to set frequency and mode  
+  aplay -D plughw:1,0 tune1.wav to start audio output with 440Hz tone  
+  press y on Terminal 2 to turn PTT on  
+  press x on Terminal 2 to turn PTT off  
+  listen on your local receiver to the output of your remote transmitter. If the tone is stable,   
+  LDG has finished tune procedure.  
+  
+Terminal 4:     
+  cd yaesu  
+  ./mic.sh start local audio  
+  
+Terminal 3:  
+  ./server.sh start audio server on remote computer  
+  press y on Terminal 2 to turn PTT on - now you can listen to your voice  
+  press x on Terminal 2 to turn PTT off and stop your transmission  
+  
+Now you can listen to your local receiver and talk via the remote transmitter.   
+
+
+####
